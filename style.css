@@ -1,0 +1,51 @@
+Here is universel selactor {
+  margin: 0;
+  padding: 0;
+}
+
+/* here is navigation section start */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 0px;
+}
+
+nav div ul {
+  display: flex;
+  text-align: center;
+  list-style: none;
+}
+nav div ul li {
+  margin: 20px;
+  padding: 8px;
+}
+nav div ul li a {
+  text-decoration: none;
+}
+nav div ul li:hover {
+  background-color: skyblue;
+}
+
+.button {
+  background-color: lightsalmon;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* here is navigation section end */
+
+**********************************
+
+/*  Here  is Hero section start  */
+
+
+
+
+/*  Here  is Hero section start  */
